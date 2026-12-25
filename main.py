@@ -8,7 +8,7 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemo
 
 # --- НАСТРОЙКИ ---
 # ВСТАВЬТЕ СЮДА ВАШ ТОКЕН ОТ BOTFATHER
-API_TOKEN = "ЗДЕСЬ_ВАШ_ТОКЕН_ОТ_BOTFATHER"
+API_TOKEN = "8993199086:AAEpiFGusD7fPQtGDifqRMPXiq7UO5HPlbM"
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=API_TOKEN)
